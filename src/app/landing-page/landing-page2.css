@@ -1,0 +1,280 @@
+@keyframes move {
+    0%{
+        transform: translateY(0px);
+    }
+    100%{
+        transform: translateY(100px);
+    }
+}
+.gym-overall .startTraining .animShow > div h2{
+    color: whitesmoke;
+}
+.gym-overall .startTraining .animShow > div:hover h2{
+    color: #d6fb00;
+}
+.gym-overall .startTraining .animShow > div:hover .imgParent img{
+    filter: brightness(.5);
+    transform: scale(1.4);
+    transition: all 0.5s ease;
+}
+.gym-overall .comment{
+    display: flex;
+    width: 100%;
+    margin-top: 200px;
+    position: relative;
+}
+.gym-overall .comment img{
+    width: 100%;
+}
+.gym-overall .comment .user-comments{
+    width: 100%;
+    max-width: 1000px;
+    background:  #191919;
+    position: absolute;
+    height: 230px;
+    bottom: 0;
+    right: 5%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+.gym-overall .comment .user-comments h2{
+    width: 95%;
+    max-width: 750px;
+    color: whitesmoke;
+    line-height: 30px;
+    font-size: 20px;
+    font-weight: 500;
+}
+.gym-overall .comment .user-comments p{
+    color: whitesmoke;
+    width: 95%;
+    max-width: 750px;
+    font-weight: 700;
+    font-size: 14px;
+}
+.gym-overall .comment .user-comments .commentTag{
+    width: 100%;
+    display: flex;
+    position: absolute;
+    top: -30px;
+    max-width: 750px;
+    gap: 20px;
+}
+.gym-overall .comment .user-comments .commentTag .line{
+    width: 25px;
+    height: 60px;
+    background: #d6fb00;
+    transform: rotate(20deg) perspective(20px);
+}
+.gym-overall .article-overall{
+    width: 95%;
+    margin-top: 200px;
+}
+.gym-overall .article-overall h1{
+    font-size: 60px;
+    color: whitesmoke;
+}
+.gym-overall .article-overall .articleParent{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.gym-overall .article-overall .articleParent .article{
+    width: 95%;
+    max-width: 450px;
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+.gym-overall .article-overall .articleParent .article .imgContainer{
+    width: 100%;
+    overflow: hidden;
+    height: 350px;
+    transition: all 0.5s ease;
+}
+.gym-overall .article-overall .articleParent .article img{
+    width: 100%;
+    transition: all 0.5s ease;
+}
+.gym-overall .article-overall .articleParent .article p{
+    font-size: 25px;
+    font-weight: 700;
+    color: whitesmoke;
+}
+.gym-overall .article-overall .articleParent .article:hover p{
+    text-decoration: underline;
+    transition: all 0.5s ease;
+}
+.gym-overall .article-overall .articleParent .article:hover img{
+    scale: 1.2;
+    filter: brightness(.7);
+    transition: all 0.5s ease;
+}
+.gym-overall .training{
+    margin-top: 200px;
+    display: flex;
+    overflow: scroll;
+    width: 100%;
+    align-items: center;
+    padding-left: 40px;
+    outline: 0;
+}
+.gym-overall .training .ig{
+    width: 40px;
+    background: #d6fb00;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    left: 0;
+}
+.gym-overall .training .ig p{
+    transform: rotate(-90deg);
+    font-weight: 600;
+    font-size: 14px;
+    position: relative;
+    bottom: 15px;
+}
+.gym-overall .training .ig img{
+    top: 15px;
+    position: relative;
+    transform: rotate(180deg);
+    width: 20px;
+}
+.gym-overall .training > img{
+    width: 300px;
+    height: 300px;
+}
+.gym-overall .training::-webkit-scrollbar{
+    height: 3px;
+}
+.gym-overall .training::-webkit-scrollbar-thumb{
+    background-color: #414040
+}
+.gym-overall footer{
+    margin-top: 200px;
+    width: 100%;
+    align-items:  center;
+    display: flex;
+    flex-direction: column;
+}
+.gym-overall footer h1{
+    font-size: 55px;
+    color: whitesmoke;
+    font-weight: 900;
+}
+.gym-overall footer .detail{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+.gym-overall footer .detail > .cred{
+    padding: 0px 40px;
+    border-right: 1px solid gray;
+    width: 100%;
+    justify-content: end;
+    display: flex;
+    flex-direction: column;
+    
+}
+.gym-overall footer .detail > .cred h5,
+.gym-overall footer .detail .address h5{
+    margin: 0;
+    color: rgba(245, 245, 245, 0.187);
+    font-weight: 500;
+    font-size: 15px;
+}
+.gym-overall footer .detail > .cred p,
+.gym-overall footer .detail .address p{
+    color: whitesmoke;
+    font-weight: 700;
+    font-size: 18px;
+}
+.gym-overall footer .detail .callToActBtn{
+    display: flex;
+    background: #d6fb00;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 35px;
+    cursor: pointer;
+    padding: 10px 5px;
+    border: 0;
+}
+.gym-overall .callToActBtn:hover p{
+    text-decoration: underline;
+}
+.gym-overall footer .detail .callToActBtn p{
+    font-weight: 800;
+    font-size: 12px;
+}
+.gym-overall footer .detail .address{
+    border-left: 1px solid gray;
+    padding: 0px 40px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.gym-overall footer h4{
+    color: whitesmoke;
+    font-weight: 500;
+    margin-top: 60px;
+    font-size: 13px;
+}
+.gym-overall footer .emailEnt{
+    display: flex;
+    width: 100%;
+    max-width: 400px;
+    border-bottom: 1px solid whitesmoke;
+    align-items: end;
+}
+.gym-overall footer .emailEnt input{
+    flex: 1;
+    height: 30px;
+    background: transparent;
+    border: 0;
+        outline: 0;
+        color: whitesmoke;
+}
+.gym-overall footer .emailEnt p{
+    color: whitesmoke;
+    position: relative;
+    top: 10px;
+    font-weight: 700;
+    cursor: pointer;
+}
+.gym-overall footer .emailEnt p:hover{
+    color: #d6fb00;
+    text-decoration: underline;
+}
+.gym-overall footer .socials{
+    display: flex;
+    gap: 20px;
+    margin-top: 40px;
+}
+.gym-overall footer .socials img{
+    width: 20x;
+    filter: invert(1);
+    height: 20px;
+    cursor: pointer;
+}
+.gym-overall footer .accreditation{
+    display: flex;
+    gap: 5px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.gym-overall footer .accreditation p{
+    font-size: 12px;
+    color: whitesmoke;
+}
+.gym-overall footer .accreditation .hoverText{
+    cursor: pointer;
+}
+.gym-overall footer .accreditation .hoverText:hover{
+    color: #d6fb00;
+}

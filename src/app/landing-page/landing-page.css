@@ -1,0 +1,302 @@
+.gym-overall{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+}
+.gym-overall header{
+    position: fixed  ;
+    left: 0;
+    width: calc(100% - 40px);
+    top: 0px;
+    /* margin-top: 10px; */
+    z-index: 2;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    background-color:  #191919;
+    align-items: center;
+    /* width: 95%; */
+    padding:0px 20px;
+}
+.gym-overall header h1{
+    color: whitesmoke;
+    font-style: italic;
+}
+.gym-overall header .logoParent{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.gym-overall header .logoParent img{
+    width: 30px;
+    height: 30px;
+    filter: invert(1);    
+}
+.gym-overall header .logoParent h4{
+    color: whitesmoke;
+}
+
+.gym-overall .callToActBtn{
+    display: flex;
+    background: #d6fb00;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    height: 30px;
+    cursor: pointer;
+    padding: 10px;
+}
+.gym-overall .callToActBtn img{
+    width: 40px;
+    height: 30px;
+    filter: invert(1);
+    transform: rotate(180deg);
+}
+.gym-overall .callToActBtn p{
+    font-weight: 600;
+    font-size: 10px;
+}
+.gym-overall .hero{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    padding: 50px 0px;
+    position: relative;
+    height: 550px;
+    
+}
+.gym-overall .linearText{
+    padding-left: 3%;
+    position: relative;
+    z-index: 1;
+}
+.gym-overall .hero .intro{
+    position: absolute;
+    right: 0;
+    top: 130px;
+    display: flex;
+    width: 100%;
+    max-width: 1100px;
+}
+.gym-overall .hero .intro img{
+    width: 95%;
+    max-width: 650px;
+    position: absolute;
+    right: 0;
+}
+.gym-overall .hero .intro .textIntro{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    left: 0;
+    top: 40px;
+    z-index: 1;
+    justify-content: center;
+}
+.gym-overall .hero .intro .textIntro p{
+    color: whitesmoke;
+    font-weight: 700;
+    font-size: 20px;
+}
+.gym-overall .hero .intro .textIntro h1{
+    font-size: 75px;
+    color: whitesmoke;
+    position: relative;
+    width: 100%;
+    max-width: 700px;
+    font-weight: 900;
+    top: -50px;
+
+}
+.gym-overall .hero .intro .textIntro h2{
+    color: #d6fb00;
+    font-size: 80px;
+    position: relative;
+    top: -180px;
+}
+.gym-overall .siderIcon{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    width: 95%;
+    margin-top: 50px;
+    gap: 30px;
+}
+.gym-overall .siderIcon img{
+    width: 32px;
+    height: 32px;
+}
+.gym-overall .admin{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* z-index: 5; */
+    position: relative;
+    height: 720px;
+}
+.gym-overall .admin .adminImg{
+    width: 280px;
+    position: relative;
+    left: 60px;
+}
+.gym-overall .admin .rotate{
+    width: 150px;
+    position: absolute;
+    left: 28%;
+    top: 100px;
+    height: 150px;
+    z-index: 1;
+    animation: rotate ease forwards;
+    animation-timeline: view();
+}
+@keyframes rotate {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+.gym-overall .admin .content{
+    font-weight: 600;
+    color: whitesmoke;
+    max-width: 720px;
+    font-size: 30px;
+    position: relative;
+    font-weight: 700;
+    line-height: 30px;
+    right: 60px;
+    width: 100%;
+    top: 200px;
+    display: flex;
+    flex-direction: column;
+    
+}
+.gym-overall .admin .content h5{
+    font-size: 16px;
+    margin-top: 40px;
+}
+.gym-overall .physic{
+    display: flex;
+    width: 95%;
+    margin-top: 200px;
+    justify-content: space-between;
+    gap: 7rem;
+    align-items: start;
+}
+
+.gym-overall .physic img{
+    object-fit: contain;
+}
+.gym-overall .physic .motAll{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-top:130px;
+    position: relative;
+    flex: 1;
+}
+.gym-overall .physic .motAll h1{
+    font-size: 50px;
+    position: absolute;
+    line-height: 50px;
+    font-weight: 900;
+    top: -140px;
+    color: whitesmoke;
+    left: -200px;
+    animation: opacity ease forwards;
+    animation-timeline: view();
+}
+@keyframes opacity {
+    0%{
+        filter: opacity(1);
+    }
+    50%{
+        filter: opacity(1);
+    }
+    100%{
+        filter: opacity(0);
+    }
+}
+.gym-overall .physic .motAll .cont{
+    width: 100%;
+    color: whitesmoke;
+}
+.gym-overall .physic .motAll .cont p{
+    width: 500px;
+    font-size: 14px;
+    font-weight: 600;
+}
+.gym-overall .coach{
+    display: flex;
+    gap: 7rem;
+    width: 95%;
+    padding-right: 50px;
+    align-items: center;
+    margin-top: 200px;
+}
+.gym-overall .coach img{
+    max-width: 500px;
+}
+.gym-overall .coach .content{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding-left: 18%;
+    color: whitesmoke;
+}
+.gym-overall .coach .content h1{
+    color: whitesmoke;
+    font-size: 55px;
+    font-weight: 900;
+    animation: opacity ease forwards;
+    animation-timeline: view();
+}
+.gym-overall .coach .content h5{
+    margin-top: 50px;
+}
+.gym-overall .startTraining{
+    display: flex;
+    flex-direction: column;
+    margin-top: 150px;
+    gap: 50px;
+}
+.gym-overall .startTraining h1{
+    font-size: 55px;
+    font-weight: 900;
+    text-align: center;
+    color: whitesmoke;
+}
+.gym-overall .startTraining .animShow{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    position: relative;
+    gap: 20px;
+}
+.gym-overall .startTraining .animShow > div{
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.gym-overall .startTraining .animShow > div .imgParent{
+    overflow: hidden;
+    width: 90%;
+    width: 300px;
+    height: 500px;  
+}
+.gym-overall .startTraining .animShow > div .imgParent img{
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    transition: all 0.5s ease;
+}
+.gym-overall .startTraining .animShow > div:nth-child(2){
+    position: relative;
+    animation: move ease forwards;
+    animation-timeline: view();
+}
